@@ -7,7 +7,7 @@
     <li>
       <%= recipe.name %>
       <%= recipe.description %>
-
+      <%= recipe.category.name %>
       <%= link_to "編集", edit_recipe_path(recipe) %>
 
       <%= link_to "削除",
