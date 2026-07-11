@@ -14,7 +14,7 @@ class RecipesController < ApplicationController
     if @recipe.save
       redirect_to recipes_path, notice: "レシピを登録しました。"
     else
-      render :new
+      render :new, status: :unprocessable_entity
     end
   end
 
@@ -26,7 +26,7 @@ class RecipesController < ApplicationController
     if @recipe.update(recipe_params)
       redirect_to recipes_path, notice: "レシピを更新しました。"
     else
-      render :edit
+      render :edit, status: :unprocessable_entity
     end
   end
 
