@@ -47,6 +47,6 @@ class RecipesController < ApplicationController
     @recipe = Recipe.find(params[:id]) 
   end
   def recipe_params
-    params.require(:recipe).permit(:name, :description, :category_id)
+    params.require(:recipe).permit(:name, :description, :category_id, :image)
   end
 end

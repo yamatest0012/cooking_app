@@ -8,6 +8,11 @@
       <%= recipe.name %>
       <%= recipe.description %>
       <%= recipe.category.name %>
+
+      <% if recipe.image.attached? %>
+        <%= image_tag recipe.image, width:150 %>
+      <% end %>
+
       <%= link_to "編集", edit_recipe_path(recipe) %>
 
       <%= link_to "削除",
