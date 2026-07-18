@@ -1,2 +1,23 @@
-def show
-end
+<h1>レシピ詳細</h1>
+
+<% if @recipe.image.attached %>
+    <%= image_tag @recipe.image, width: 300 %>
+<% end %>
+
+<p>
+    <strong>料理名</strong><br>
+    <%= @recipe.name %>
+</P>
+
+<p>
+    <strong>説明</strong><br>
+    <%= @recipe.description %>
+</p>
+
+<p>
+    <strong>カテゴリ</strong><br>
+    <%= @recipe.category.name %>
+</p>
+
+<%= link_to "編集", edit_recipe_path(@recipe) %> |
+<%= link_to "一覧へ戻る", recipes_path %>

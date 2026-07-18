@@ -1,5 +1,5 @@
 class RecipesController < ApplicationController
-   before_action :set_recipe, only: [:edit, :update, :destroy]
+   before_action :set_recipe, only: [:edit, :update, :destroy, :show]
   def index
     @recipes = Recipe.all
   end
@@ -22,6 +22,9 @@ class RecipesController < ApplicationController
 
   def edit
     @categories = Category.all
+  end
+
+  def show
   end
 
   def update
